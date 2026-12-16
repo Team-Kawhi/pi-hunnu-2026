@@ -6,6 +6,7 @@
 | 小组仓库 | <https://github.com/Team-Kawhi/pi-hunnu-2026> |
 | 课程版 Pi 基线提交号 | `f19f2ff01d379f2af3192ab2d14b7e9e183fd8f8` |
 | 基线说明 | 在小组仓库 `main` 分支执行 `git rev-parse HEAD` 得到；本次实测即基于该提交构建的课程版 Pi |
+| 需求 Issue | <https://github.com/Team-Kawhi/pi-hunnu-2026/issues/1> |
 | 实测日期 | 2026-12-16 |
 
 > 本文档记录实践 06 的现状实测与需求设计，对应的需求 Issue 创建在小组仓库中；实践 07、08 继续引用该 Issue。
