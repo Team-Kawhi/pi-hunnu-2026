@@ -171,12 +171,12 @@
 | T1 实现 `/changes` 扩展 | [#2](https://github.com/Team-Kawhi/pi-hunnu-2026/issues/2) | [#3](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/3) | `quan-gen` | 已合入 `main`，`c446c4103` | 洪嘉伟（条件 3）：[评论](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/3#issuecomment-7803610157)；李艺淼（条件 1、2）：[评论](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/3#issuecomment-7840776774) |
 | T2 验证用例与测试脚本 | [#8](https://github.com/Team-Kawhi/pi-hunnu-2026/issues/8) | [#9](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/9) | `its-manty` | OPEN；已请求 `quan-gen` 评审 | 待非作者评审 |
 | T3 运行说明与演示记录 | [#4](https://github.com/Team-Kawhi/pi-hunnu-2026/issues/4) | [#6](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/6) | `kky-112` | 已合入 `main`，`b28050757` | 李艺淼（非作者复核并修正文档）：[评论](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/6#issuecomment-7840832350) |
-| T4 交叉评审与验收记录 | [#5](https://github.com/Team-Kawhi/pi-hunnu-2026/issues/5) | [#7](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/7) | `kky-112` | 本 PR | 李艺淼复核：[本 PR 评论待发布后回填] |
+| T4 交叉评审与验收记录 | [#5](https://github.com/Team-Kawhi/pi-hunnu-2026/issues/5) | [#7](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/7) | `kky-112` | 本 PR；非作者复核通过，待合入 | 李艺淼复核并更新正式证据：[评论](https://github.com/Team-Kawhi/pi-hunnu-2026/pull/7#issuecomment-7840886284) |
 
 ## 5. 未决问题
 
 1. T2 PR #9 已推送测试脚本、验证记录及在合入后的最新 `main` 直接复跑的结果，但截至本记录更新尚无另一位组员的评审评论；已向 `quan-gen` 发评审请求。未完成非作者复核与合并前，不关闭任务 Issue #8 或整体需求 Issue #1。
-2. 本 PR #7 需要李艺淼完成非作者复核并合入后，才能把 T4 标记为完成。
+2. 本 PR #7 已由李艺淼完成非作者复核并通过，待合入后由 GitHub 自动关闭任务 Issue #5；合入前不提前标记 T4 为已完成。
 3. 原始实践 06 固定样例会话不在两位实测者本机，已分别重建并注明；绝对 token/cost/context 与需求引用值不同，不作伪造对齐。三条验收条件的核心输出与不改变会话/统计的断言均已有实际结果。
 4. 基线版本没有 `/help`，已用实际命令菜单等价检查并在条件 3 保留偏差披露。
 
@@ -186,4 +186,4 @@
 - 验收条件 2：**通过**（李艺淼独立空白会话与真实边界会话实测；脚本 10/10 PASS，失败退出码 1）。
 - 验收条件 3：**通过（基线差异已披露）**（洪嘉伟非作者原始实测，`/changes` 前后统计与 JSONL 不变，`/export`、命令菜单正常）。
 - **功能验收结论：三条验收条件均有实际输出与明确通过结论，`/changes` 功能验收通过。**
-- **协作闭环状态：尚未完全关闭。** T1、T3 已合入；T2 PR #9 待非作者复核与合并，T4 本记录 PR #7 待非作者复核并合入。上述流程完成后由组内更新本结论并关闭需求 Issue #1；当前不提前标记整体 Done。
+- **协作闭环状态：尚未完全关闭。** T1、T3 已合入；T4 本记录已通过非作者复核、待合入；T2 PR #9 仍待非作者复核与合并。上述流程完成后由组内更新本结论并关闭需求 Issue #1；当前不提前标记整体 Done。
