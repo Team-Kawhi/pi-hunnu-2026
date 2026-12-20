@@ -211,7 +211,7 @@ MIT
 - 需求 Issue：<https://github.com/Team-Kawhi/pi-hunnu-2026/issues/1>
 - 需求文档：[practice06-requirements.md](practice06-requirements.md)
 - 课程版基线提交：`f19f2ff01d379f2af3192ab2d14b7e9e183fd8f8`
-- 固定交付版本：tag `v1-changes`（指向包含本节说明的交付提交；提交号与差异见 [docs/practice08-acceptance.md](docs/practice08-acceptance.md)）
+- 固定交付版本：tag `v1-changes`（指向包含本节说明与验收记录的交付提交；`git rev-parse v1-changes` 可查完整提交号，相对基线的差异见 [docs/practice08-acceptance.md](docs/practice08-acceptance.md)）
 - 集成验收记录：[docs/practice08-acceptance.md](docs/practice08-acceptance.md)
 - 其他文档：[docs/changes-command.md](docs/changes-command.md)（运行说明与演示）、[docs/verification-record.md](docs/verification-record.md)（T2 验证用例与测试记录）、[docs/acceptance-record.md](docs/acceptance-record.md)（实践 07 验收记录）
 
