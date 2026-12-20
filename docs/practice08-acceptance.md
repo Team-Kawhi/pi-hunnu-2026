@@ -22,7 +22,7 @@
 | 功能实现合入提交 | `c446c410334bb4c61d3c4b931d6f57262a5926bb`（2026-12-18，PR #3 合入 `.pi/extensions/changes.ts`） |
 | 其他关键 PR 合入 | PR #9（T2）→ `97e5fd43d49b86d2338601223378b83058876ef6`；PR #6（T3）→ `b28050757`；PR #7（T4）→ `376904ff7`；PR #10（交付说明与验收脚本）→ `686a7a2938b00dbe200d46b2e698c5188cd5a095` |
 | 固定交付版本 | tag **`v1-changes`**，指向包含 README 交付说明、验收脚本与本记录的交付提交（`git rev-parse v1-changes` 可得完整提交号） |
-| 本次复验检出提交 | `686a7a2938b00dbe200d46b2e698c5188cd5a095`（PR #10 合并提交；交付 tag 只在它之后追加本验收记录与 3 张截图，扩展、核心源码、README、测试脚本均逐字节一致，可用 `git diff --stat 686a7a2 v1-changes` 复核） |
+| 本次复验检出提交 | `686a7a2938b00dbe200d46b2e698c5188cd5a095`（PR #10 合并提交；交付 tag 相对它只新增本验收记录与 3 张截图，并把 README 中 tag 提交号的一句说明改为 `git rev-parse v1-changes`，`git diff --stat 686a7a2 v1-changes` 可复核；扩展、核心源码、测试脚本逐字节一致） |
 | 交付差异 | 相对基线：`686a7a2` 共 9 个文件改动，全部为新增扩展、需求/验证文档、测试脚本与 README 交付说明；`packages/`、`apps/`、`scripts/`、`package.json`、`package-lock.json`、`tsconfig*.json` 零差异。加上本记录与截图后交付版本相对基线共涉及 13 个文件（12 个新增 + README 增加一节），核心源码仍零改动 |
 | README 交付页 | [README.md · 第 18 组交付：`/changes` 扩展](../README.md#第-18-组交付changes-扩展) |
 
